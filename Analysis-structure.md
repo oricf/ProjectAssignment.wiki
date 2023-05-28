@@ -6,11 +6,11 @@ Each of these classes is responsible for storing a certain part of the data for 
 
 Aside from these classes we have a main class which is not used to store information, but it is where the graphic design of the app is. This class grafico is in charge of running the program as we see it. 
 
-We then have another class utilidades which is used to read the csv and edit them from the actual app. 
+We then have another clas,s utilidades, which is used to read the csv and it also has the necessary functions to edit these csv from the actual app. 
 
 Finally, we have the class diabetrack which has a series of fundamental functions that are called in the class grafico to assure the program works the way we need it to. 
 
-To actually run the ap you need to run the following code:
+To actually run the app you need to run the following code:
 
        def main():
            g=Grafico()
