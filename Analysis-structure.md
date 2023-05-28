@@ -1,4 +1,4 @@
-For this app we used object-oriented programming. Due to this the files to run this program consist of several different classes and other functions. 
+For this app we used object-oriented programming. Due to this the files to run this program consist of several different classes and other functions. We also use csv files where all of the patient data is stored. 
 
 We have 9 different classes, those being: azucar, cita, comida, insulina, medicacion, paciente, persona, receta y sintomas. 
 
